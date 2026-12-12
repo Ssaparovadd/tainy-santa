@@ -34,7 +34,7 @@ main,header{position:relative;z-index:2}header{z-index:5}
 .box{width:176px;height:150px;margin:50px auto 20px;position:relative;cursor:pointer}.bd{position:absolute;bottom:0;left:8px;width:160px;height:104px;background:var(--r)}.bd:before,.lid:before{content:"";position:absolute;left:68px;width:24px;top:0;height:100%;background:var(--au)}.lid{position:absolute;top:0;width:176px;height:48px;background:#a3243a;transition:all 1s}.lid:before{left:76px}.box.open .lid{transform:translateY(-110px) rotate(-14deg);opacity:0}.box:hover{animation:wob .6s}@keyframes wob{25%{transform:rotate(-4deg)}75%{transform:rotate(4deg)}}
 .big{font-size:2rem;text-align:center;color:var(--g);font-family:"Marck Script",serif}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
-</style><script src="config.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script></head><body><div id="snow"></div><div id="app"></div>
+</style><script src="config.js"></script><script src="supabase.js"></script></head><body><div id="snow"></div><div id="app"></div>
 <script>
 const $=s=>document.querySelector(s),E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const sh=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
